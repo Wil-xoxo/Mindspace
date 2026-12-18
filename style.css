@@ -1,0 +1,200 @@
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F1ED;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+header {
+    background-color: #557C68;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #557C68;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}
+/* MENU BUTTON */
+.menu-toggle {
+    display: none;
+    background-color: white;
+    color: #557C68;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+/* MOBILE MENU */
+@media (max-width: 600px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+
+    nav ul.show-menu {
+        display: flex;
+    }
+}
+/* WELLBEING CARDS */
+.wellbeing-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.wellbeing-card {
+    background-color: #F5F1ED;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.wellbeing-card img {
+    width: 85%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.wellbeing-card h3 {
+    margin: 15px 0 10px;
+}
+@media (max-width: 768px) {
+    .wellbeing-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* WELLBEING TIPS */
+section ul {
+    padding-left: 25px;
+    margin-top: 15px;
+}
+
+section ul li {
+    margin-bottom: 10px;
+    line-height: 1.7;
+
+
+}
+
+.about-image {
+    width: 100%;
+    max-width: 350px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+/* CONTACT FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+form input,
+form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    width: 100%;
+}
+
+form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+form button {
+    background-color: #557C68;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
